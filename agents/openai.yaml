@@ -1,0 +1,3 @@
+interface:
+  display_name: "Directorist Core Feature Extension"
+  short_description: "Audit, implement, test, and hand off Directorist Core features"
